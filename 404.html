@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting...</title>
+    <script>
+      var l = window.location;
+      if (l.pathname.indexOf("/Threads-Clone/") !== 0) {
+        l.replace("/Threads-Clone" + l.pathname + l.search + l.hash);
+      }
+    </script>
+  </head>
+  <body></body>
+</html>
